@@ -5,4 +5,4 @@
 * Fundamentals of control theory by Brian Douglas: Best book to start [Get it here](https://engineeringmedia.com/books)
 
 ## Applied in robotics
-* 💎 Robotacademy the best place to understand all topics in control theory [Link][https://robotacademy.net.au/]
+* 💎 Robotacademy the best place to understand all topics in control theory [Link](https://robotacademy.net.au/)
