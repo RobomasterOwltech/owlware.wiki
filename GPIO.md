@@ -1,0 +1,1 @@
+GPIO Stands for General Purpose Input and Output
