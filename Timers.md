@@ -16,7 +16,7 @@ El reloj mama, papa, abuelo, el principal contador de todos
 Formalmente: Permite que el sistema inicie una acción de forma periódica. Esta acción se realiza internamente a un ritmo fijo sin señal externa.
 
 ![image](https://github.com/user-attachments/assets/15eb3ef6-1de8-4c5c-923c-90a6214ed496)
-$\System Clock Frequency/StreLoadMax = Counter Frequency/$
+$System Clock Frequency/StreLoadMax = Counter Frequency$
 Segundos * System Clock Frequency = Periodo en segundos
 
 
