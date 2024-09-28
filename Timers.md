@@ -28,6 +28,15 @@ Supongamos que 75 gigahertz es demasiado para un led, si queremos evitar que rev
 
 ![image](https://github.com/user-attachments/assets/947c900b-5782-4387-9e32-b8144734ff35)
 
+##AutoReloadPeriod
+
+Como sabe el micro que ya llego a cierto tiempo y necesita resetear su estado? necesitaremos un autoreload period Formalmente es valor que se carga automáticamente en el contador después de alcanzar un límite predefinido. 
+
+## PWM
+Tenemos un valor fijo de voltaje, suponga usted de 3V como podriamos hacer que un led tenga diferentes niveles de brillos? Una genial idea que no se a quien se le ocurrio fue dividir la salida del voltaje del micro, es decir si podemos controlar que de un pulso solo 10% este prendido tendriamos un brillo bajo, esto se le conoce PWM mejor conocido como Pulse Width Modulation, basicamente modificamos el porcentaje de señal mandada por un pulso para regular la potencia de un micro.
+
+![image](https://github.com/user-attachments/assets/c63ce496-9a8c-4a53-9a5e-9b50177c929d)
+
 
 
 
