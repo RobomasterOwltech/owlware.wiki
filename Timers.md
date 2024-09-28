@@ -20,5 +20,14 @@ $System Clock Frequency \div StreLoadMax = Counter Frequency$
 
 $Segundos * System Clock Frequency = Periodo en segundos$
 
+## Prescaler
+
+Supongamos que 75 gigahertz es demasiado para un led, si queremos evitar que reviente (literalmente) los micros vienen con un divisor llamado prescaler, formalmente: Actúa como un divisor de frecuencia que reduce la frecuencia del reloj de entrada al temporizador.
+
+![image](https://github.com/user-attachments/assets/4cb4b4f7-c0f3-48c3-9dc2-a827ad77f2e1)
+
+![image](https://github.com/user-attachments/assets/947c900b-5782-4387-9e32-b8144734ff35)
+
+
 
 
