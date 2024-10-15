@@ -1,6 +1,3 @@
-# CAN
-
-
 [Text Intro](https://www.can-cia.org/can-knowledge/)
 
 [Visual Intro](https://www.youtube.com/watch?v=DlbkWryzJqg)
