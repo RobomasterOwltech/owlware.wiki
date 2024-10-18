@@ -18,3 +18,5 @@ To begin SPI communication, the main must send the clock signal and select the s
 SPI is a full-duplex interface; both main and subnode can send data at the same time via the MOSI and MISO lines respectively.
 
 ## Clock polarity and clock phase
+In SPI, the main can select the clock polarity and clock phase. 
+![image](https://github.com/user-attachments/assets/13291a37-df44-4356-94d1-a03305f8e892)
