@@ -26,9 +26,14 @@
 
 **When working with embedded systems, we mainly work with the physical, data link**
 
+## Physical
+
+## Data link
+
+
 --------
 # Fetching types 
-https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-interrupt.152493/
+
 ## Polling 
 
 * Software implemented
@@ -36,6 +41,8 @@ https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-in
 * The state changes on the loop/flag reading
 * Can block the processor from doing other things
 * Easy to set up 
+![polling](https://github.com/user-attachments/assets/7cee618b-113a-4c54-b74a-30da2fe42b82)
+
 
 ## Interrupt 
 
@@ -45,8 +52,6 @@ https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-in
 * Try to not do something computationally complex
 
 ![image](https://github.com/user-attachments/assets/556af6a5-ba6a-4813-bcf2-523671ef6b44)
-
-https://digilent.com/blog/wp-content/uploads/2015/01/check-interrupt-flag.png
 
 ## DMA - Direct Memory Access
 * Can handle data transfers without the processor intervention.
@@ -66,5 +71,6 @@ https://wiki.st.com/stm32mcu/wiki/Getting_started_with_DMA
 # SBUS - signal inverted
 
 # References 
-* https://embetronicx.com/tutorials/microcontrollers/stm32/stm32-dma-tutorial-part-1/}
+* https://embetronicx.com/tutorials/microcontrollers/stm32/stm32-dma-tutorial-part-1/
 * https://digilent.com/blog/interrupts-vs-polling-whats-the-dif-interrupt-ference/
+* https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-interrupt.152493/
