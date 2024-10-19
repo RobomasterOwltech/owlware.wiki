@@ -94,8 +94,11 @@ Note: The network tool will not connect to a device unless all four identity obj
 Device Configuration File.
 Like a more complete EDS, with more than generic parameters
 
+------
+# CAN Receive Filters
 
-
+[Beginning STM32: Developing with FreeRTOS, libopencm3 and GCC](https://learning.oreilly.com/library/view/beginning-stm32-developing/9781484236246/). Warren Gay.
+------
 ### From:
 [What are PAL, HAL, CAL?](https://www.linkedin.com/pulse/importance-well-designed-architecture-embedded-software-prajwal-b-v)
 
