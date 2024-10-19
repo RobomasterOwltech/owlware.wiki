@@ -52,6 +52,8 @@
 * Try to not do something computationally complex
 
 ![image](https://github.com/user-attachments/assets/556af6a5-ba6a-4813-bcf2-523671ef6b44)
+![supermeme_7h53_54](https://github.com/user-attachments/assets/f595be41-ba88-40f6-8010-f84815d51667)
+
 
 ## DMA - Direct Memory Access
 * Can handle data transfers without the processor intervention.
