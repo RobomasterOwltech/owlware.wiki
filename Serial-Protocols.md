@@ -26,16 +26,50 @@
 
 
 --------
-# Network Layers TCP 
+# OSI Model, and Network Layers
 
+![image](https://github.com/user-attachments/assets/88a70216-cd8f-4738-b05c-d87c886763db)
+
+When working with embedded systems, we mainly work with the physical, data link 
+--------
 # Fetching types 
 https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-interrupt.152493/
 ## Polling 
+
+* Software implemented
+* Continuously checks the value of the pin 
+* The state changes on the loop/flag reading
+* Can block the processor from doing other things
+* Easy to set up 
+
 ## Interrupt 
-## DMA
+
+* Hardware implemented 
+* ISR - Interrupt Service Routine
+* IRQ - Interrupt Request
+* Try to not do something computationally complex
+
+![image](https://github.com/user-attachments/assets/556af6a5-ba6a-4813-bcf2-523671ef6b44)
+
+https://digilent.com/blog/wp-content/uploads/2015/01/check-interrupt-flag.png
+
+## DMA - Direct Memory Access
+* Can handle data transfers without the processor intervention.
+* Needs special hardware
+* Peripheral to memory or Memory to peripheral
+* Typically uses interrupts to notify when transfer has started/completed 
+
+![image](https://github.com/user-attachments/assets/7f5488b7-eaa1-47c5-b926-d23dfe6e38b5)
+
 https://wiki.st.com/stm32mcu/wiki/Getting_started_with_DMA
 
 # Packages 
 
+![image](https://github.com/user-attachments/assets/ebf27c74-8cb9-4adb-b642-9eb49d64d349)
+
 
 # SBUS - signal inverted
+
+# References 
+* https://embetronicx.com/tutorials/microcontrollers/stm32/stm32-dma-tutorial-part-1/}
+* https://digilent.com/blog/interrupts-vs-polling-whats-the-dif-interrupt-ference/
