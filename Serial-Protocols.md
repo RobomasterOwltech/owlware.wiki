@@ -30,7 +30,8 @@
 
 ![image](https://github.com/user-attachments/assets/88a70216-cd8f-4738-b05c-d87c886763db)
 
-When working with embedded systems, we mainly work with the physical, data link 
+**When working with embedded systems, we mainly work with the physical, data link**
+
 --------
 # Fetching types 
 https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-interrupt.152493/
