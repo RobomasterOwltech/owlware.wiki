@@ -21,7 +21,7 @@ Can Bus uses differential signaling, and the difference in voltage across CAN_H 
 
 [Source](https://danfosseditron.zendesk.com/hc/en-gb/articles/360042232992-CAN-bus-physical-layer)
 
-### CAN Transciever:
+### CAN Transceiver:
 The role of the transceiver is simply to drive and detect data to and from the bus. It converts the single-ended
 logic used by the controller to the differential signal transmitted over the bus. It also determines the bus logic
 state from the differential voltage, rejects the common-mode noise, and outputs a single-ended logic signal to
@@ -43,11 +43,11 @@ Message send on a CAN Network, the differences between generations are ID length
 
 It can have different purposes, and such different service indicators. Every service has allocated different word aranges, and purposes, so, be careful when choosing. 
 * NMT: Network Management. Control the node state.
-* SYNC: Syncronization. Syncrorinez inputs and outputs between the network and the master. 
+* SYNC: Synchronization. Synchronize inputs and outputs between the network and the master. 
 * EMCY: Emergency. Communicate to all the network a node is failing, along with failure info.
 * [PDO](https://www.can-cia.org/can-knowledge/canopen/pdo-protocol): Process Data Object. Transmit real-time data, along with timestamps
 * SDO: Service Data Object. Transmit non real-time data
-    * SDO recieve (request)
+    * SDO receive (request)
     * PDO transmit (response)
     * Monitoring: periodically check if all the nodes are fine.
 
@@ -55,18 +55,19 @@ It can have different purposes, and such different service indicators. Every ser
 
 **COB-ID:** Communication Object Identifier, a combatin of the Node ID and the function mode. 
 
-### CAN Functions
+------
+# CAN Functions
 Function code:
-Stabilished the intent of the CAN frame. Each funcition code has several CAN Nodes IDs
+Established the intent of the CAN frame. Each function code has several CAN Nodes IDs
 
 
 
 
 
-### CAN ODS
+## CAN ODS
 Object Dictionaries.
 
-A unique attribute for a CAN node (device). It contains entries with device configuration as a standarized structure. I can be accesed by SDO.
+A unique attribute for a CAN node (device). It contains entries with device configuration as a standardized structure. I can be accessed by SDO.
 
 Components:
 * Index (node ID)
@@ -80,7 +81,7 @@ Components:
 
 ### CAN EDS
 Electronic Data Sheet.
-Standaratized file format for ODS. Like a human readable ODS. Template for the OD file. Contains device objects. And service tools to update devices.
+Standardized file format for ODS. Like a human readable ODS. Template for the OD file. Contains device objects. And service tools to update devices.
 
 Note: The network tool will not connect to a device unless all four identity object parameters match.
 
