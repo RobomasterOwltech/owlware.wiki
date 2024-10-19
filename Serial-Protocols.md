@@ -18,10 +18,14 @@
 ## Serial
 * The value is encoded 
 * The complete signal varies on the protocol 
+
+
 | Good | Bad | 
 |------|-----|
 |![image](https://github.com/user-attachments/assets/a1064cc8-0511-4da4-84bb-d4f5e8e032f9) | ![image](https://github.com/user-attachments/assets/3dc5e35f-bacc-4c69-8cc6-57b1b9ee2191)|
 
+
+--------
 # Network Layers TCP 
 
 # Fetching types 
