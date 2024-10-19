@@ -34,7 +34,7 @@ CPHA = 1 sample data on the trailing edge.
 
 In regular mode, an individual chip select for each subnode is required from the main. Once the chip select signal is enabled (pulled low) by the main, the clock and data on the MOSI/MISO lines are available for the selected subnode. If multiple chip select signals are enabled, the data on the MISO line is corrupted, as there is no way for the main to identify which subnode is transmitting the data.
 
-## Daisy-Chain Method
+### Daisy-Chain Method
 
 ![image](https://github.com/user-attachments/assets/477dd881-f537-4b55-b607-79a13c13932c)
 
@@ -43,3 +43,6 @@ The number of clock cycles required to transmit data is proportional to the subn
 
 ![image](https://github.com/user-attachments/assets/17b71964-d66a-433a-b61c-c527d079b170)
 
+
+### Reference
+https://www.analog.com/en/resources/analog-dialogue/articles/introduction-to-spi-interface.html
