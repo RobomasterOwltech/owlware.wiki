@@ -1,18 +1,12 @@
 # Signal Types
-## Analog
+## Analog vs Digital
 
-* Es como los números reales, pueden ser un entero, o fraccionales
-* Sus voltajes son de {-∞,+∞}
-
-![analogSig](https://github.com/user-attachments/assets/f41b16b6-59ff-49c2-a49a-7bfe8d0a4fc9)
-
-## Digital
-* Es una muestra
-* La escala se limita a lo que el chip puede procesar 
-* Tratan de representar de manera finita los valores analógicos
- 
-
-![digSignal](https://github.com/user-attachments/assets/94b4cdb0-e404-4675-845e-4720123fdbe5)
+| Analog | Digital | 
+|--------|---------|
+| Es como los números reales, pueden ser un entero, o fraccionales | Es una muestra de la digital |
+| Sus voltajes son de {-∞,+∞} | La escala se limita a lo que el chip puede procesar  |
+|  | Tratan de representar de manera finita los valores analógicos |
+| ![analogSig](https://github.com/user-attachments/assets/f41b16b6-59ff-49c2-a49a-7bfe8d0a4fc9) | ![digSignal](https://github.com/user-attachments/assets/94b4cdb0-e404-4675-845e-4720123fdbe5) | 
 
 
 ## Serial
