@@ -3,9 +3,9 @@
 
 | Analog | Digital | 
 |--------|---------|
-| Es como los números reales, pueden ser un entero, o fraccionales | Es una muestra de la analoga |
+| Es como los números reales, pueden ser un entero, o fraccionales | Es una muestra de la digital |
 | Sus voltajes son de {-∞,+∞} | La escala se limita a lo que el chip puede procesar  |
-| Continua | Tratan de representar de manera finita los valores analógicos |
+|  | Tratan de representar de manera finita los valores analógicos |
 | ![analogSig](https://github.com/user-attachments/assets/f41b16b6-59ff-49c2-a49a-7bfe8d0a4fc9) | ![digSignal](https://github.com/user-attachments/assets/94b4cdb0-e404-4675-845e-4720123fdbe5) | 
 
 
@@ -24,16 +24,14 @@
 
 ![image](https://github.com/user-attachments/assets/88a70216-cd8f-4738-b05c-d87c886763db)
 
+![PHYSICALBUSSES](https://github.com/user-attachments/assets/cc7b5744-dc53-4e91-9a26-01d08fd5831e)
+
+
 **When working with embedded systems, we mainly work with the physical, data link**
-
-## Physical
-
-## Data link
-
 
 --------
 # Fetching types 
-
+https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-interrupt.152493/
 ## Polling 
 
 * Software implemented
@@ -41,8 +39,6 @@
 * The state changes on the loop/flag reading
 * Can block the processor from doing other things
 * Easy to set up 
-![polling](https://github.com/user-attachments/assets/7cee618b-113a-4c54-b74a-30da2fe42b82)
-
 
 ## Interrupt 
 
@@ -52,8 +48,8 @@
 * Try to not do something computationally complex
 
 ![image](https://github.com/user-attachments/assets/556af6a5-ba6a-4813-bcf2-523671ef6b44)
-![supermeme_7h53_54](https://github.com/user-attachments/assets/f595be41-ba88-40f6-8010-f84815d51667)
 
+https://digilent.com/blog/wp-content/uploads/2015/01/check-interrupt-flag.png
 
 ## DMA - Direct Memory Access
 * Can handle data transfers without the processor intervention.
@@ -73,6 +69,5 @@ https://wiki.st.com/stm32mcu/wiki/Getting_started_with_DMA
 # SBUS - signal inverted
 
 # References 
-* https://embetronicx.com/tutorials/microcontrollers/stm32/stm32-dma-tutorial-part-1/
+* https://embetronicx.com/tutorials/microcontrollers/stm32/stm32-dma-tutorial-part-1/}
 * https://digilent.com/blog/interrupts-vs-polling-whats-the-dif-interrupt-ference/
-* https://forum.allaboutcircuits.com/threads/difference-between-polling-dma-and-interrupt.152493/
