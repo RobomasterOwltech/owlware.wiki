@@ -11,7 +11,6 @@
 |- minCurrent : uint8 |
 |- id : uint8 |
 |************|
-|Metodos |
 |+ setControlType : void |
 |+ setReference : void |
 |+ getFeedback : uint16 |
@@ -27,6 +26,5 @@
 |- channel : int8 |
 |- ccr : uint8 |
 |************|
-|Metodos |
 |+ setVelocity : void |
 |+ setOrientation : void |
